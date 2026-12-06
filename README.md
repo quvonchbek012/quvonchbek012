@@ -16,9 +16,9 @@ I'm a **Full-Stack Web Developer** specializing in building modern web applicati
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Streak & Activity
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=quvonchbek012&show_icons=true&theme=tokyonight)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=quvonchbek012&theme=tokyonight)](https://git.io/streak-stats)
 
 ---
 
