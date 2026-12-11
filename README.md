@@ -1,6 +1,6 @@
 ### Hi there, I'm Quvonchbek! 👋
 
-I'm a **software devloper** specializing in building modern web applications, scalable e-commerce platforms, and intuitive admin dashboards.
+I'm a **software enginer** specializing in building modern web applications, scalable e-commerce platforms, and intuitive admin dashboards.
 
 ---
 
